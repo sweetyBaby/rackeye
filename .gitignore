@@ -1,0 +1,38 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# 本地虚拟环境
+.venv/
+
+# 工具生成的输出
+test report/
+.rackeye_last_outdir.json
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 云盘临时文件
+*.baiduyun.uploading.cfg
+._tmp_*
+.rackeye_en_last_outdir.json
+
+# 数据包与临时分析输出
+PCAN数据记录*.zip
+*table*.csv
+*_events.csv
+_tmp_events.csv
+
+# 构建/虚拟环境输出（本地）
+.venv_linux/
+build/
+build*/
+dist/
+dist*/
+playwright-browsers/
+test_export.html
+test_export.pdf
+test_export.png
